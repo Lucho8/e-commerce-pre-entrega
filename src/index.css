@@ -1,0 +1,34 @@
+:root {
+  --color-midnight-oil: #000000;
+  --color-ghost-white: #ffffff;
+  --color-steel-gray: #1d1d1d;
+  --color-muted-ash: #383838;
+  --color-dim-gray: #888888;
+  --font-soehne-mono: 'Soehne Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  --radius-cards: 10px;
+  --radius-buttons: 10px;
+}
+
+body {
+  background-color: var(--color-midnight-oil);
+  color: var(--color-ghost-white);
+  font-family: var(--font-soehne-mono);
+  margin: 0;
+  padding: 0;
+}
+
+a { color: var(--color-ghost-white); text-decoration: none; }
+button {
+  background-color: var(--color-ghost-white);
+  color: var(--color-midnight-oil);
+  border: none;
+  padding: 10px 20px;
+  border-radius: var(--radius-buttons);
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+button:hover {
+  background-color: var(--color-dim-gray);
+  color: var(--color-ghost-white);
+}

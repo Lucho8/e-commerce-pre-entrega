@@ -1,0 +1,9 @@
+.navbar {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+.active-link {
+  border-bottom: 2px solid var(--color-ghost-white);
+  padding-bottom: 2px;
+}

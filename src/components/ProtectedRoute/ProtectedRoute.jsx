@@ -1,0 +1,13 @@
+import { useContext } from 'react';
+import { Navigate } from 'react-router-dom';
+import { AuthContext } from '../../context/AuthContext';
+
+const ProtectedRoute = ({ children }) => {
+  const { isAuthenticated } = useContext(AuthContext);
+  
+  if (!isAuthenticated) {
+    return <Navigate to="/" />; // Redirige al inicio si no está logueado (pero como siempre esta logueado, esto no se ejecutará)
+  }
+  return children;
+};
+export default ProtectedRoute;
