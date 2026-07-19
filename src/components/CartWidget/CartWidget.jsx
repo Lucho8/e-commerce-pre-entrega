@@ -4,11 +4,12 @@ import { CartContext } from '../../context/CartContext';
 import './CartWidget.css';
 
 const CartWidget = () => {
-  const { totalItems } = useContext(CartContext);
+  
+  const { totalQuantity } = useContext(CartContext);
 
   return (
     <Link to="/carrito" className="cart-widget-link">
-      🛒 {totalItems > 0 && <span>{totalItems}</span>}
+      🛒 {totalQuantity > 0 && <span>{totalQuantity}</span>}
     </Link>
   );
 };
